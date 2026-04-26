@@ -1,0 +1,28 @@
+# Azure Functions requirements
+azure-functions
+
+# Core LLM and Agents (versions matching working CLI chatbot)
+openai>=1.0.0
+langchain==0.3.25
+langchain-openai==0.3.7
+langchain-community==0.3.17
+langchain-core==0.3.59
+langchain-text-splitters==0.3.8
+
+# Vector Store (RAG)
+chromadb>=0.4.0
+langchain-chroma==0.2.2
+
+# PDF Processing
+pypdf>=3.0.0
+
+# HTTP Requests (FDA API)
+requests>=2.31.0
+
+# Date Parsing
+python-dateutil>=2.8.0
+
+# Environment
+python-dotenv>=1.0.0
+
+
